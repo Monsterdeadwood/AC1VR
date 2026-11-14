@@ -1,0 +1,86 @@
+> [!IMPORTANT]
+> **[TEST BUILDS & DISCUSSION · FLAT2VR DISCORD](https://discord.gg/P4q9zt7ek)**
+> Testing, build requests, feedback and discussion happen in the **Flat2VR Modding Discord**. Join the server and find the **Assassin’s Creed VR** thread.
+
+![Assassin’s Creed VR — Monsterdeadwood VR mods](assets/vr-banner.svg)
+
+# Assassin’s Creed VR
+
+[English](README.md) · [Русский](README_RU.md) · [Flat2VR Discord](https://discord.gg/P4q9zt7ek) · [All projects](PORTFOLIO.md)
+
+![Project status](assets/vr-status.svg)
+
+Monsterdeadwood’s experimental Assassin’s Creed PC/DX10 VR branch: head-tracked first-person exploration, tracked hands, hand-driven ledge climbing and sword interaction with the original game systems.
+
+**Current documented branch: DX10 OpenXR variants / November 14 grip branch.**
+
+## Installation
+
+1. Ask for the current **AC1VR DX10 OpenXR** test package in the Assassin’s Creed thread on Flat2VR. Use the exact game EXE supported by that package.
+2. Extract the complete supplied mod folder and follow that variant’s game-folder placement instructions.
+3. Connect PC VR, activate its OpenXR runtime and open the package’s **RUN.bat**.
+4. Use the included controls and test the requested save/location. The current climbing/sword experiments are version-specific.
+
+Current test-package availability is coordinated in Discord. Use the complete package for your supported game build; this project page is separate from a release download.
+
+## What this project brings to VR
+
+- OpenXR headset presentation and tracked first-person camera/hand integration.
+- Experimental independent left/right ledge anchors and controller-driven pull-up.
+- Grip keeps searching after a miss while held; support can transfer between hands.
+- Climbing puts away the sword through the original inventory route.
+- Sword attachment/contact work reaches original game damage in controlled tests.
+
+<details>
+<summary><b>Controller quick reference</b></summary>
+
+| Input | Action |
+| --- | --- |
+| Grip near a tested ledge | Hold to seek and maintain a hand anchor in the rebuilt-grip candidate |
+| Controller movement while anchored | Drive the experimental pull-up |
+| Release Grip | Release that hand’s support |
+| Included package controls | Use the exact layout supplied for your variant |
+
+The complete package control sheet takes precedence for its version and interaction profile.
+
+</details>
+
+## Current status
+
+**Experimental development.** The rebuilt-grip candidate passed 32 real-game/XR Sim checks across two Acre ledges, hand transfer, pull-up, landing, original enemy grab/throw and sword contact.
+
+- Latest climbing/camera changes need physical-headset comfort validation; two tested ledges do not establish support for every city surface.
+- Historical startup/load failures and the additional combat-test restoration issue remain documented development questions.
+
+Loaded hanging-camera response, sword alignment and broader interaction coverage are active local experiments alongside preserved test variants.
+
+[Detailed status and validation scope](docs/PROJECT_STATUS.md)
+
+## Testing & feedback
+
+Post in the game’s [Flat2VR thread](https://discord.gg/P4q9zt7ek) with your **mod version, game/store version, headset, OpenXR runtime, GPU, reproduction steps and the package’s diagnostic ZIP**. A short video is helpful for visual or handling problems.
+
+## Other VR mods by Monsterdeadwood
+
+| Game / project | Focus | Visibility |
+| --- | --- | --- |
+| [Battlefield 3 VR](https://github.com/Monsterdeadwood/BF3VR) | Campaign, tracked weapons and hands | Private |
+| [Crysis 2 VR](https://github.com/Monsterdeadwood/C2VR) | Nanosuit combat, physical interaction and spatial UI | Private |
+| [NOVA · CS:GO Legacy VR](https://github.com/Monsterdeadwood/CSGOVR) | CS:GO Legacy local matches with motion controls | Private |
+| [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR) | Time powers, nine weapons and roomscale posture | Private |
+| [You Are Empty: Absolute Edition VR](https://github.com/Monsterdeadwood/YouAreEmptyAEVR) | Absolute Edition VR, weapons and hand interaction | Public |
+| [Alone in the Dark 2008 VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR) | Survival-horror VR and held-item interaction | Public |
+| [Rainbow Six Siege VR](https://github.com/Monsterdeadwood/SiegeVR) | Legacy Siege stereo and tracked weapon handling | Public |
+| [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr) | Stereo driving, vehicle menus and native effects | Private |
+| [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR) | Pilot combat and Titan cockpit VR | Private |
+| [Metro 2033 VR](https://github.com/Monsterdeadwood/Metro2033VR) | Original Metro VR and native physics experiments | Public |
+| [Insurgency VR](https://github.com/Monsterdeadwood/InsurgencyVR) | Early VR integration research | Private |
+| [Counter-Strike: Source VR](https://github.com/Monsterdeadwood/CSSVR) | Counter-Strike: Source VR development | Private |
+
+Private repository links are available to invited collaborators. Public project pages are marked above.
+
+## Credits & development notes
+
+Project maintained by [Monsterdeadwood](https://github.com/Monsterdeadwood). This is an independent fan VR project; you need your own supported copy of the original game.
+
+Documentation reviewed: **14 November 2026**.
