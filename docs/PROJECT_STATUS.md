@@ -9,6 +9,15 @@ Reviewed **14 November 2026**. Documented branch: **DX10 OpenXR variants / Novem
 - The rebuilt-grip candidate passed 32 real-game/XR Sim checks across two Acre ledges, hand transfer, pull-up, landing, original enemy grab/throw and sword contact.
 - The later hanging-camera candidate passed its main 29-check camera/climbing route. Its additional combat cleanup result remains separate.
 
+## Follow-up tests reviewed 16 November 2026
+
+The November 15 climbing test exercised progressive load transfer and release in XR Sim with data from original climb poses. The HumanGround recovery test returned one guard from a sword-induced fall through the original get-up to idle. Return to full combat and physical headset use remain open.
+
+Verification records used for this section
+
+- `AC1VR_CLIMB_ANIMATION_SUPPORT_20261115.txt`
+- `AC1VR_HUMANGROUND_RECOVERY_20261115.txt`
+
 ## Current limits
 
 - Latest climbing/camera changes need physical-headset comfort validation; two tested ledges do not establish support for every city surface.

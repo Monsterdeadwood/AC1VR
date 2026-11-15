@@ -14,7 +14,7 @@
 
 Monsterdeadwood’s experimental Assassin’s Creed PC/DX10 VR branch: head-tracked first-person exploration, tracked hands, hand-driven ledge climbing and sword interaction with the original game systems.
 
-**Current documented branch: DX10 OpenXR variants / November 14 grip branch.**
+**Package baseline on this page: DX10 OpenXR variants / November 14 grip branch.**
 
 ## Installation
 
@@ -46,6 +46,11 @@ Current test-package availability is coordinated in Discord. Use the complete pa
 The complete package control sheet takes precedence for its version and interaction profile.
 
 </details>
+
+## Features in newer test builds
+
+- **Transfer your weight while climbing.** The prototype uses the original Altaïr animation data to shift support between hands. XR Sim exercised both grip orders, movement under one hand and release back to the original game support.
+- **The guard can get up again.** After a tracked sword hit and a physical fall, one tested guard completed the original get-up and returned to his idle state. Foot support quality and headset comfort remain open.
 
 ## Current status
 
