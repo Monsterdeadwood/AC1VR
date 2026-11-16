@@ -40,10 +40,3 @@ This overview was reconciled against the project’s recorded package notes and 
 - `AC1VR OpenXR exact-EXE variant package checks`
 
 Game execution, simulator validation and physical-headset feedback are reported separately above. Features from a separate experimental branch are identified explicitly.
-
-## Кратко по-русски
-
-Экспериментальная VR-ветка Assassin’s Creed PC/DX10 от Monsterdeadwood: обзор от первого лица шлемом, руки от контроллеров, лазание за уступы и взаимодействие мечом с родными системами игры.
-
-- Последним изменениям лазания и камеры нужна проверка удобства в физическом шлеме; два уступа не подтверждают все поверхности городов.
-- Исторические сбои запуска/загрузки и восстановление после дополнительного боевого теста остаются открытыми вопросами.
