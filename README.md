@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> **TEST BUILDS & DISCUSSION**
+> **💬 TEST BUILDS & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Assassin’s Creed 1 thread](https://discord.com/channels/747967102895390741/1561892823492595742)**
 >
@@ -9,13 +9,17 @@
   <img src="assets/vr-banner.png" alt="Assassin’s Creed VR" width="470">
 </p>
 
-## INSTALLATION
+<a name="installation"></a>
+
+## 📦 INSTALLATION
 
 1. Install the supported original **Assassin’s Creed** PC build for the **DX10 OpenXR** package.
 2. Extract the mod and place the full folder as directed for that package variant.
 3. Connect PC VR, select your OpenXR runtime, run **`RUN.bat`**, and load the test save.
 
-## FEATURES
+<a name="features"></a>
+
+## ⚡ FEATURES
 
 ### CLIMB HAND OVER HAND
 
@@ -27,4 +31,29 @@ In the combat test, moving the tracked blade into contact caused damage through 
 
 The latest climbing test covered two Acre ledges in XR Sim.
 
-[Other VR mods](PORTFOLIO.md) · [Tester credits](TESTERS.md) · [Build details](docs/PROJECT_STATUS.md)
+<a name="screenshots"></a>
+
+## 📸 In-game screenshots
+
+<p align="center">
+  <a href="assets/gameplay/acre-ledge-grip.jpg"><img src="assets/gameplay/acre-ledge-grip.jpg" alt="Gripping a stone ledge with both hands in Acre" width="48%" align="top"></a>
+  <a href="assets/gameplay/close-range-sword-combat.jpg"><img src="assets/gameplay/close-range-sword-combat.jpg" alt="Close-range sword combat in first person" width="48%" align="top"></a>
+</p>
+
+[Tester credits](TESTERS.md) · [Build details](docs/PROJECT_STATUS.md)
+
+<a name="other-vr-mods"></a>
+
+## 🎮 Other VR mods
+
+- [Alone in the Dark (2008) VR](https://github.com/Monsterdeadwood/AloneInTheDark2008VR)
+- [Battlefield 3: VRevamp](https://github.com/Monsterdeadwood/Battlefield-3-VRevamp)
+- [Burnout Paradise Remastered VR](https://github.com/Monsterdeadwood/BUrnOutPvr)
+- [Crysis 2: VRevamp](https://github.com/Monsterdeadwood/C2VR)
+- [NOVA · CS:GO Legacy VR](https://github.com/Monsterdeadwood/CSGOVR)
+- [Metro 2033 VR](https://github.com/Monsterdeadwood/Metro2033VR)
+- [Rainbow Six Siege VR](https://github.com/Monsterdeadwood/SiegeVR)
+- [Star Wars: The Force Unleashed II VR](https://github.com/Monsterdeadwood/TFU2VR)
+- [TimeShift VR](https://github.com/Monsterdeadwood/TimeShiftVR)
+- [Titanfall 1 VR](https://github.com/Monsterdeadwood/Titanfall1VR)
+- [You Are Empty: Absolute Edition VR](https://github.com/Monsterdeadwood/YouAreEmptyAEVR)
