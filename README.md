@@ -14,8 +14,8 @@
 ## 📦 INSTALLATION
 
 1. Install the original **Assassin’s Creed** on PC with **DirectX 10**.
-2. Download the mod from the Assassin’s Creed thread and follow the included instructions for where to put the complete folder.
-3. Connect PC VR, select your OpenXR runtime, run **`RUN.bat`**, and load the supplied save.
+2. **Put the mod archive next to the game’s `.exe`.** Extract the complete archive there and keep the mod folder intact.
+3. Connect PC VR, select your OpenXR runtime, run **`RUN.bat`** from the extracted mod folder, and load the supplied save.
 
 <a name="features"></a>
 
