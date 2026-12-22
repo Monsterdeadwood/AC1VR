@@ -1,4 +1,8 @@
 > [!IMPORTANT]
+> **[Download Assassin’s Creed 1 VR R137-HF2](https://github.com/Monsterdeadwood/AC1VR/releases/download/ac1vr-r137-hf2-memory-block-4/AC1VR_R137_HF2_Mission_4.zip)** · [Release notes](https://github.com/Monsterdeadwood/AC1VR/releases/tag/ac1vr-r137-hf2-memory-block-4)
+>
+> Test Memory Block 4 in Acre or start `RUN.bat --campaign` to use your own saves.
+>
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Assassin’s Creed 1 thread](https://discord.com/channels/747967102895390741/1561892823492595742)**
