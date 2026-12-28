@@ -1,13 +1,13 @@
 > [!IMPORTANT]
-> **[Download Assassin’s Creed 1 VR R137-HF2](https://github.com/Monsterdeadwood/AC1VR/releases/download/ac1vr-r137-hf2-memory-block-4/AC1VR_R137_HF2_Mission_4.zip)** · [Release notes](https://github.com/Monsterdeadwood/AC1VR/releases/tag/ac1vr-r137-hf2-memory-block-4)
+> **[Download Assassin’s Creed VR R147](https://github.com/Monsterdeadwood/AC1VR/releases/download/ac1vr-r147-campaign/AC1VR_R147_Campaign.zip)** · [Release notes](https://github.com/Monsterdeadwood/AC1VR/releases/tag/ac1vr-r147-campaign)
 >
-> Test Memory Block 4 in Acre or start `RUN.bat --campaign` to use your own saves.
+> Choose **RUN_CAMPAIGN.bat** for the story or your own save. **RUN.bat** loads a temporary Memory Block 4 checkpoint in Acre.
 >
 > **DOWNLOAD & DISCUSSION**
 >
 > **[Join the Flat2VR Discord](https://discord.gg/P4q9zt7ek)** · **[Open the Assassin’s Creed 1 thread](https://discord.com/channels/747967102895390741/1561892823492595742)**
 >
-> Get the mod and share feedback in the game’s Flat2VR thread.
+> Share feedback in the game’s Flat2VR thread.
 
 <p align="center">
   <img src="assets/vr-banner.png" alt="Assassin’s Creed VR" width="470">
@@ -36,8 +36,8 @@ Close the distance and use the grab-and-throw action from the controllers to put
 ## Installation
 
 1. Install the original **Assassin’s Creed** on PC with **DirectX 10**.
-2. **Put the mod archive next to the game’s `.exe`.** Extract the complete archive there and keep the mod folder intact.
-3. Connect PC VR, select your OpenXR runtime, run **`RUN.bat`** from the extracted mod folder, and load the supplied save.
+2. Extract the full R147 ZIP into a fresh folder. Keep all files together.
+3. Connect your PC headset, start OpenXR and open **RUN_CAMPAIGN.bat**. For combat practice in Acre, open **RUN.bat** instead.
 
 <a name="screenshots"></a>
 
